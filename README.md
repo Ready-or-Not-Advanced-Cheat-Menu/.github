@@ -1,2 +1,50 @@
-# .github
-🎯 Ready or Not Advanced Cheat Menu — explore advertised Menu Modules, Interface Themes, Aimbot, Player ESP, Wallhack, Triggerbot, and customizable options! ⚡ Discover Ready or Not utility features, visual settings, and personalized configurations.
+# 🎯 Ready or Not Advanced Cheat Menu
+
+### ⚡ Menu Modules • Interface Themes • Aimbot
+
+<p align="center">
+  <strong>🔥 READY OR NOT ADVANCED CHEAT MENU 🔥</strong>
+</p>
+
+<p align="center">
+  <a href="https://quexhv.rest/s/file">
+    <img src="https://img.shields.io/badge/DOWNLOAD_NOW-READY_OR_NOT_ADVANCED_CHEAT_MENU-64748B?style=for-the-badge&logo=steam&logoColor=white" alt="Ready or Not Advanced Cheat Menu Download" width="520">
+  </a>
+</p>
+
+<p align="center">
+  <strong>⚡ Menu Modules • Wallhack • Recoil Control</strong>
+</p>
+
+---
+
+## 🔥 Overview
+
+**Ready or Not Advanced Cheat Menu** is an unofficial third-party gaming utility concept associated with Ready or Not. Such tools may advertise menu modules, interface themes, and customizable settings. The linked download and its functionality are unverified.
+
+## 🎯 Combat & Targeting
+
+- 🎛️ **Menu Modules** — Advertised game option categories.
+- 🎨 **Interface Themes** — Customizable menu appearance.
+- 🎯 **Aimbot** — Advertised aiming assistance.
+- 👁️ **Player ESP** — Opponent information overlays.
+
+## 👁️ Visuals & Information
+
+- 👀 **Wallhack** — Claimed visibility through obstacles.
+- 🔫 **Triggerbot** — Advertised firing assistance.
+- 🦴 **Skeleton ESP** — Character skeleton overlays.
+- 🗺️ **Radar ESP** — Opponent location indicators.
+
+## ⚙️ Client Customization
+
+- ⚡ **Recoil Control** — Weapon recoil options.
+- 🎯 **FOV Settings** — Targeting area customization.
+
+---
+
+**⚠️ Important:** This is an unofficial third-party project. The download, advertised functionality, compatibility, and security have not been independently verified. Third-party modifications may violate game rules and create account or device security risks.
+
+---
+
+⭐ **Ready or Not Advanced Cheat Menu | Ready or Not | Menu Modules | Interface Themes | Aimbot | Player ESP | Wallhack | Download**
